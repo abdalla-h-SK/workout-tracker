@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/workout_tracker
+    url: ${DB_URL}
     username: postgres
     password: boody
     driver-class-name: org.postgresql.Driver
@@ -17,7 +17,7 @@ spring:
 application:
   security:
     jwt:
-      secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+      secret-key: ${SECRET_KEY}
       expiration: 86400000
       refresh-token:
         expiration: 604800000
